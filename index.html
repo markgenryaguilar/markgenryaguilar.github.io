@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mark Aguilar — Google Ads &amp; Meta Ads Specialist</title>
+<meta name="description" content="Mark Aguilar is a paid media specialist focused on Google Ads and Meta Ads campaign management, conversion tracking, and performance reporting for service-based and eCommerce businesses.">
+<style>
+  :root {
+    --ink: #1a2233;
+    --ink-soft: #4a5568;
+    --accent: #1a56db;
+    --accent-soft: #e8effc;
+    --bg: #ffffff;
+    --bg-alt: #f7f9fc;
+    --border: #e2e8f0;
+    --max: 880px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+    position: sticky; top: 0; background: rgba(255,255,255,.95); backdrop-filter: blur(6px);
+    z-index: 10;
+  }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; }
+  .logo span { color: var(--accent); }
+  nav a {
+    color: var(--ink-soft); text-decoration: none; margin-left: 22px; font-size: .92rem; font-weight: 500;
+  }
+  nav a:hover { color: var(--accent); }
+
+  .hero { padding: 88px 0 72px; }
+  .hero .kicker {
+    color: var(--accent); font-weight: 600; font-size: .85rem;
+    text-transform: uppercase; letter-spacing: .08em; margin-bottom: 14px;
+  }
+  .hero h1 { font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.15; letter-spacing: -.02em; margin-bottom: 20px; }
+  .hero p { color: var(--ink-soft); max-width: 620px; font-size: 1.1rem; }
+  .hero .cta { margin-top: 30px; }
+  .btn {
+    display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+    padding: 12px 26px; border-radius: 8px; font-weight: 600; font-size: .95rem;
+  }
+  .btn:hover { background: #1747b8; }
+
+  section { padding: 64px 0; }
+  section.alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  h2 { font-size: 1.6rem; letter-spacing: -.01em; margin-bottom: 10px; }
+  .sub { color: var(--ink-soft); margin-bottom: 36px; max-width: 640px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 24px;
+  }
+  .card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+  .card p { color: var(--ink-soft); font-size: .95rem; }
+  .card .ico {
+    width: 38px; height: 38px; border-radius: 9px; background: var(--accent-soft);
+    display: flex; align-items: center; justify-content: center; margin-bottom: 14px;
+    color: var(--accent); font-size: 1.1rem; font-weight: 700;
+  }
+
+  .about-flex { display: flex; gap: 40px; flex-wrap: wrap; }
+  .about-flex > div { flex: 1 1 320px; }
+  .about-flex p + p { margin-top: 14px; }
+  .about-flex p { color: var(--ink-soft); }
+  ul.plain { list-style: none; }
+  ul.plain li {
+    padding: 10px 0 10px 28px; position: relative; color: var(--ink-soft); font-size: .97rem;
+    border-bottom: 1px solid var(--border);
+  }
+  ul.plain li:last-child { border-bottom: none; }
+  ul.plain li::before {
+    content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700;
+  }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+  .chip {
+    background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: .87rem;
+    padding: 8px 14px; border-radius: 999px;
+  }
+
+  .api-note {
+    background: var(--bg); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+    border-radius: 10px; padding: 22px 26px; color: var(--ink-soft); font-size: .97rem;
+  }
+  .api-note strong { color: var(--ink); }
+
+  .contact-box { text-align: center; }
+  .contact-box .email {
+    font-size: 1.25rem; font-weight: 600; color: var(--accent); text-decoration: none;
+  }
+  .contact-box .email:hover { text-decoration: underline; }
+  .contact-meta { color: var(--ink-soft); margin-top: 10px; font-size: .95rem; }
+
+  footer {
+    border-top: 1px solid var(--border); padding: 28px 0; color: var(--ink-soft); font-size: .88rem;
+  }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  footer a { color: var(--ink-soft); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Mark <span>Aguilar</span></div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#tools">Tools &amp; API Use</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Google Ads &amp; Meta Ads Specialist</div>
+    <h1>Paid media management, conversion tracking &amp; performance reporting</h1>
+    <p>I help service-based and eCommerce businesses get measurable results from paid media. From campaign builds and ongoing optimisation across Google Ads and Meta Ads to airtight conversion tracking — I look after the details that make advertising budgets work harder.</p>
+    <div class="cta">
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <h2>Services</h2>
+    <p class="sub">Hands-on paid-media management across the Google and Meta ecosystems.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="ico">G</div>
+        <h3>Google Ads Management</h3>
+        <p>Build-out and ongoing optimisation of Search, Performance Max, Shopping and Display campaigns — account structure, targeting, keyword and search-term management, negative keyword hygiene, bidding, budgets and ad copy testing.</p>
+      </div>
+      <div class="card">
+        <div class="ico">M</div>
+        <h3>Meta Ads Management</h3>
+        <p>Lead generation (lead forms and on-site conversions) and sales campaigns across Advantage+, catalog/dynamic product ads and standard campaigns — with custom and lookalike audiences to sharpen targeting.</p>
+      </div>
+      <div class="card">
+        <div class="ico">✓</div>
+        <h3>Conversion Tracking &amp; Analytics</h3>
+        <p>Accurate measurement set up properly: Google Analytics 4, Google Tag Manager, Google Ads conversion tracking with enhanced conversions, Meta Pixel, and custom WooCommerce data-layer tracking — plus audits to diagnose and resolve attribution issues.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🛒</div>
+        <h3>Merchant Center &amp; Shopping</h3>
+        <p>Google Merchant Center setup, product feed health and policy compliance for eCommerce stores running Shopping and Performance Max campaigns.</p>
+      </div>
+      <div class="card">
+        <div class="ico">📊</div>
+        <h3>Reporting &amp; Auditing</h3>
+        <p>Clear monthly performance reporting and in-depth account audits — account health, wasted spend, tracking accuracy and structural issues, with practical recommendations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <div class="about-flex">
+      <div>
+        <p>I'm Mark Aguilar, a paid media specialist based in Angeles City, Philippines. I set up and co-manage Google Ads and Meta Ads campaigns for service-based and eCommerce clients internationally, backing every campaign with hands-on measurement so optimisation decisions stay grounded in accurate, well-attributed data.</p>
+        <p>My focus is the unglamorous work that actually moves performance: clean account structure, trustworthy conversion data, disciplined search-term and audience management, and honest reporting. I believe an ad account should be able to explain itself — every dollar spent should have a reason.</p>
+      </div>
+      <div>
+        <ul class="plain">
+          <li>Google Ads: Search, Performance Max, Shopping &amp; Display</li>
+          <li>Meta Ads: Advantage+, catalog/dynamic &amp; lead-gen campaigns</li>
+          <li>GA4 &amp; Google Tag Manager implementation</li>
+          <li>Enhanced conversions &amp; Meta Pixel setup</li>
+          <li>Google Merchant Center &amp; feed compliance</li>
+          <li>Account audits &amp; monthly reporting</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications" class="alt">
+  <div class="wrap">
+    <h2>Certifications</h2>
+    <p class="sub">Current Google Ads certifications.</p>
+    <div class="chips">
+      <span class="chip">Google Ads Search</span>
+      <span class="chip">Google Ads Display</span>
+      <span class="chip">Google Ads Video</span>
+      <span class="chip">Google Ads Measurement</span>
+      <span class="chip">Google Ads Analytics</span>
+      <span class="chip">AI-Powered Performance Ads</span>
+      <span class="chip">AI-Powered Shopping Ads</span>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <h2>Tools &amp; API Use</h2>
+    <p class="sub">How I use the Google Ads API in my work.</p>
+    <div class="api-note">
+      <p><strong>Internal tooling only.</strong> I use the Google Ads API to build internal, read-focused tooling for the advertising accounts I directly manage: automated performance reporting, account-health and policy checks, search-term analysis and audit workflows — built as Model Context Protocol (MCP) integrations used with Claude to speed up analysis and surface optimisation opportunities. This tooling is for my own account-management work — it is not a third-party product, is not resold or offered to external users, and does not manage accounts I do not have authorised access to.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap contact-box">
+    <h2>Contact</h2>
+    <p class="sub" style="margin-left:auto;margin-right:auto;">Questions about your Google Ads or Meta Ads account, tracking setup, or working together? Email me.</p>
+    <a class="email" href="mailto:markgenryaguilar@gmail.com">markgenryaguilar@gmail.com</a>
+    <p class="contact-meta">Mark Aguilar · Google Ads &amp; Meta Ads Specialist · Angeles City, Philippines</p>
+    <p class="contact-meta"><a href="https://www.linkedin.com/in/markgenryaguilar/" rel="me">LinkedIn: markgenryaguilar</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Mark Aguilar. All rights reserved.</div>
+    <div><a href="mailto:markgenryaguilar@gmail.com">markgenryaguilar@gmail.com</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
